@@ -1,6 +1,6 @@
 # Introduction
 
-## Evaluation of Wiki
+## Evaluation of Wiki Contributions
 
 Potential criteria include: 
 * Accuracy
