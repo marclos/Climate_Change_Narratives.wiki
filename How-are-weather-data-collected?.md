@@ -1,3 +1,12 @@
+# Introduction
+
+## Evaluation of Wiki
+
+Potential criteria include: 
+* Accuracy
+* Clarity
+* Organization
+
 # Land-based Temperature Data
 
 text here..
